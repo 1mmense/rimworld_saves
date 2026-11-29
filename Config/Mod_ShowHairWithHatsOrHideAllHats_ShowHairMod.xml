@@ -12,7 +12,7 @@
 					<li>InVacuum</li>
 				</conditionDefNames>
 				<notConditionDefNames />
-				<hatState>HidesAllHair</hatState>
+				<hatState>HidesHairShowsBeard</hatState>
 				<hatDefNames>
 					<li>Apparel_CowboyHat</li>
 					<li>Apparel_BowlerHat</li>
@@ -68,7 +68,7 @@
 			<li>
 				<conditionDefNames />
 				<notConditionDefNames />
-				<hatState>HidesAllHair</hatState>
+				<hatState>HidesHairShowsBeard</hatState>
 				<hatDefNames>
 					<li>Apparel_CowboyHat</li>
 					<li>Apparel_BowlerHat</li>

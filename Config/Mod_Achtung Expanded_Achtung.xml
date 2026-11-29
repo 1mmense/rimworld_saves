@@ -1,10 +1,10 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <SettingsBlock>
 	<ModSettings Class="AchtungMod.AchtungSettings">
-		<positioningEnabled>True</positioningEnabled>
+		<positioningEnabled>False</positioningEnabled>
 		<rescueEnabled>True</rescueEnabled>
 		<achtungKey>Ctrl</achtungKey>
-		<forceCommandMenuMode>PressForMenu</forceCommandMenuMode>
+		<forceCommandMenuMode>PressForPosition</forceCommandMenuMode>
 		<forceCommandMenuKey>Alt</forceCommandMenuKey>
 		<draftedColonistDraggingMode>Always</draftedColonistDraggingMode>
 		<BreakLevel>AlmostExtreme</BreakLevel>
@@ -15,7 +15,7 @@
 		<queueForcedJobs>True</queueForcedJobs>
 		<workMarkers>Animated</workMarkers>
 		<buildingSmart>True</buildingSmart>
-		<keepDraftedAndUndraftedCommandsSeparate>False</keepDraftedAndUndraftedCommandsSeparate>
+		<keepDraftedAndUndraftedCommandsSeparate>True</keepDraftedAndUndraftedCommandsSeparate>
 		<maxForcedItems>64</maxForcedItems>
 		<lastEnabledMaxForcedItems>64</lastEnabledMaxForcedItems>
 		<menuDelay>250</menuDelay>

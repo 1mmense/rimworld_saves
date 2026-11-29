@@ -1,0 +1,7 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<SettingsBlock>
+	<ModSettings Class="QuestExpirationCriticalAlert.QECA_Settings">
+		<hours>6</hours>
+		<reminder>True</reminder>
+	</ModSettings>
+</SettingsBlock>
