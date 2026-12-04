@@ -1,14 +1,14 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <PrefsData>
-  <volumeMaster>0.8280098</volumeMaster>
+  <volumeMaster>0.4017197</volumeMaster>
   <volumeGame>0.4901719</volumeGame>
-  <volumeMusic>0.502457</volumeMusic>
+  <volumeMusic>0</volumeMusic>
   <volumeAmbient>0.3980344</volumeAmbient>
   <volumeUI>0.6130221</volumeUI>
   <screenWidth>1920</screenWidth>
-  <screenHeight>1080</screenHeight>
-  <windowPositionX>-2147483648</windowPositionX>
-  <windowPositionY>-2147483648</windowPositionY>
+  <screenHeight>1200</screenHeight>
+  <windowPositionX>9</windowPositionX>
+  <windowPositionY>102</windowPositionY>
   <fullscreen>True</fullscreen>
   <scaleRelativeToSystem>True</scaleRelativeToSystem>
   <uiScale>1</uiScale>
