@@ -1,0 +1,287 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<savedXenotype>
+	<meta>
+		<gameVersion>1.7.5011 rev24</gameVersion>
+		<modIds>
+			<li>brrainz.harmony</li>
+			<li>ludeon.rimworld</li>
+			<li>ludeon.rimworld.royalty</li>
+			<li>ludeon.rimworld.ideology</li>
+			<li>ludeon.rimworld.biotech</li>
+			<li>ludeon.rimworld.anomaly</li>
+			<li>ludeon.rimworld.odyssey</li>
+			<li>unlimitedhugs.hugslib</li>
+			<li>oskarpotocki.vanillafactionsexpanded.core</li>
+			<li>anomalypatch.1trickpwnyta</li>
+			<li>arylice.rimworld.automaticstumpchopping</li>
+			<li>cat2002.showhair</li>
+			<li>frozensnowfox.filthvanisheswithrainandtime</li>
+			<li>derekbickley.ltocolonygroupsfinal</li>
+			<li>robertshepard.unlimitedhugs.hugslib</li>
+			<li>vengie.achtungexpanded17</li>
+			<li>kipsmods.adjustableabilitycooldowns</li>
+			<li>lecht.autorepairon</li>
+			<li>ben.automaticnightowl</li>
+			<li>falconne.bwm</li>
+			<li>automatic.bionicicons</li>
+			<li>brrainz.cameraplus</li>
+			<li>nep.caravanghouls</li>
+			<li>void.charactereditor</li>
+			<li>avilmask.commonsense</li>
+			<li>petetimessix.compacthediffs</li>
+			<li>microus.creepjoinersromance</li>
+			<li>syrus.customizeanimals</li>
+			<li>mlie.cutplantsbeforebuilding</li>
+			<li>caesarv6.damageindicators</li>
+			<li>merthsoft.designatorshapes</li>
+			<li>telardo.dragselect</li>
+			<li>ganja.dropinventory</li>
+			<li>dubwise.dubsmintmenus</li>
+			<li>dubwise.dubsmintminimap</li>
+			<li>mlie.durableclothes</li>
+			<li>leoltron.explicittimings</li>
+			<li>inglix.fasterbiosculptingpod</li>
+			<li>stevezero.fullarmorhandsfeet</li>
+			<li>telefonmast.graphicssettings</li>
+			<li>sclarke.groundtargeter1.6temp</li>
+			<li>yakobo.groupdrugs</li>
+			<li>orion.hospitality</li>
+			<li>s4.imtryingtosaveyou</li>
+			<li>vengie.bubblesexpanded</li>
+			<li>keyz182.keyzallowutilities</li>
+			<li>supes.mapwideorbitaltradebeacon</li>
+			<li>erdelf.minifyeverything</li>
+			<li>kapitanoczywisty.minimallightcontrol</li>
+			<li>amch.needbaroverflow</li>
+			<li>andromeda.niceinventorytab</li>
+			<li>shipdontnuketile.sentinel</li>
+			<li>cedaro.nohopelessromance</li>
+			<li>doug.nojobauthors</li>
+			<li>edern.norandomapparelonideoedit</li>
+			<li>dawnsglow.numbers</li>
+			<li>telardo.numberstraitaddon</li>
+			<li>mlie.prisoncommons</li>
+			<li>hatti.qualitybuilder</li>
+			<li>reiquard.questexpirationcriticalalert</li>
+			<li>hellrevenger.quickarea</li>
+			<li>longwater.smartstockpilecreation</li>
+			<li>mastertea.randomplus</li>
+			<li>memegoddess.replacestuff</li>
+			<li>jaxe.rimhud</li>
+			<li>mlie.savemaps</li>
+			<li>blockdude.scrollablegizmos</li>
+			<li>memegoddess.searchanddestroy</li>
+			<li>bp.showbuildablematerialcount</li>
+			<li>mlie.showmeyourhands</li>
+			<li>haecriver.simplymorecolors</li>
+			<li>mlie.singleplanttexturepatch</li>
+			<li>sarg.smartspeed</li>
+			<li>dhultgren.smarterconstruction</li>
+			<li>sunlamphonesty.1trickpwnyta</li>
+			<li>defi.tickspersecond.rw</li>
+			<li>timmyliang.tradehelper</li>
+			<li>madarauchiha.undraftaftertucking</li>
+			<li>ow.ru.core</li>
+			<li>vanillaexpanded.vwe</li>
+			<li>sl4vp0wer.weareunited</li>
+			<li>bodlosh.weaponstats</li>
+			<li>com.yayo.yayoani.continued.briana17</li>
+			<li>frozensnowfox.complexjobs</li>
+			<li>robtrg.compacthedifffix</li>
+			<li>andromeda.nicehands</li>
+			<li>kamikadza13.rimhud</li>
+			<li>andromeda.usefulmarks</li>
+			<li>lzws.derekbickley.ltocolonygroupsfinal</li>
+			<li>ru.pashka.frozensnowfox.complexjobs</li>
+		</modIds>
+		<modSteamIds>
+			<li>0</li>
+			<li>0</li>
+			<li>1149640</li>
+			<li>1392840</li>
+			<li>1826140</li>
+			<li>2380740</li>
+			<li>3022790</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>867467808</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>2566316158</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+			<li>0</li>
+		</modSteamIds>
+		<modNames>
+			<li>Harmony</li>
+			<li>Core</li>
+			<li>Royalty</li>
+			<li>Ideology</li>
+			<li>Biotech</li>
+			<li>Anomaly</li>
+			<li>Odyssey</li>
+			<li>HugsLib</li>
+			<li>Vanilla Expanded Framework</li>
+			<li>1trickPwnyta's Anomaly Patch</li>
+			<li>[ARY] Automatic Stump Chopping [1.5 to 1.7]</li>
+			<li>[CAT] Show Hair With Hats or Hide All Hats</li>
+			<li>[FSF] Filth Vanishes With Rain And Time</li>
+			<li>[LTO] Colony Groups</li>
+			<li>[RUS] HugsLib</li>
+			<li>Achtung! Expanded</li>
+			<li>Adjustable Ability Cooldowns</li>
+			<li>Auto-repair On</li>
+			<li>Automatic Night Owl</li>
+			<li>Better Workbench Management - 1.7 Waylith (Unofficial)</li>
+			<li>Bionic icons</li>
+			<li>Camera+</li>
+			<li>Caravan Ghouls</li>
+			<li>Character Editor</li>
+			<li>Common Sense</li>
+			<li>Compact Hediffs</li>
+			<li>Creep Joiners Romance Patch</li>
+			<li>Customize Animals</li>
+			<li>Cut plants before building (Continued)</li>
+			<li>Damage Indicators [1.7]</li>
+			<li>Designator Shapes</li>
+			<li>DragSelect</li>
+			<li>Drop All Inventory (Continued)</li>
+			<li>Dubs Mint Menus</li>
+			<li>Dubs Mint Minimap</li>
+			<li>Durable Clothes (Continued)</li>
+			<li>Explicit Timings</li>
+			<li>Faster Biosculpter Pod</li>
+			<li>Full Armor - Hands and Feet [1.6]</li>
+			<li>Graphics Settings</li>
+			<li>Ground Targeter</li>
+			<li>Group Actions</li>
+			<li>Hospitality (Continued)</li>
+			<li>I'm Trying To Save You! (Pawn Dressing Rework)</li>
+			<li>Interaction Bubbles Expanded</li>
+			<li>Keyz' Allow Utilities</li>
+			<li>Map Wide Orbital Trade Beacon</li>
+			<li>MinifyEverything</li>
+			<li>Minimal Light Control</li>
+			<li>Need Bar Overflow</li>
+			<li>Nice Inventory Tab</li>
+			<li>No Gravship Launch Site World Map</li>
+			<li>No Hopeless Romance</li>
+			<li>No Job Authors</li>
+			<li>No Random Apparel on Ideology Edit</li>
+			<li>Numbers (1.6 Temp)</li>
+			<li>Numbers Trait AddOn</li>
+			<li>Prison Commons (Continued)</li>
+			<li>QualityBuilder Unofficial 1.6</li>
+			<li>Quest Expiration Critical Alert</li>
+			<li>Quick Area</li>
+			<li>Quick Stockpile Creation</li>
+			<li>RandomPlus</li>
+			<li>Replace Stuff - Continued</li>
+			<li>RimHUD</li>
+			<li>Save Maps (Continued)</li>
+			<li>Scrollable Gizmos</li>
+			<li>Search and Destroy (Continued)</li>
+			<li>Show Buildable Material Count</li>
+			<li>Show Me Your Hands</li>
+			<li>Simply More Colors</li>
+			<li>Single Plant Texture Patch (Continued)</li>
+			<li>Smart Speed</li>
+			<li>Smarter Construction</li>
+			<li>Sun Lamp Auto-Basins</li>
+			<li>TicksPerSecond - 1.6</li>
+			<li>TradeHelper</li>
+			<li>Undraft After Tucking</li>
+			<li>Vanilla Expanded Framework Russian Language Pack</li>
+			<li>Vanilla Weapons Expanded</li>
+			<li>We Are United</li>
+			<li>WeaponStats</li>
+			<li>Yayo Animation 1.7 + Tick Fix</li>
+			<li>[FSF] Complex Jobs</li>
+			<li>Compact Hediffs 1.7 fix</li>
+			<li>Nice Hands Retexture</li>
+			<li>RimHUD rus</li>
+			<li>Useful Marks</li>
+			<li>Русский язык для [LTO] Colony Groups</li>
+			<li>[FSF] Complex Jobs Russian Language</li>
+		</modNames>
+	</meta>
+	<xenotype>
+		<name>первозданный</name>
+		<genes />
+		<iconDef>Basic</iconDef>
+	</xenotype>
+</savedXenotype>

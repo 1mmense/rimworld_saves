@@ -463,13 +463,6 @@
     </value>
   </li>
   <li>
-    <key>MainTab_kNumbersOverviewTab</key>
-    <value>
-      <keyBindingA>None</keyBindingA>
-      <keyBindingB>None</keyBindingB>
-    </value>
-  </li>
-  <li>
     <key>Designator_PreviousDrawStyle</key>
     <value>
       <keyBindingA>Q</keyBindingA>
@@ -488,13 +481,6 @@
     <value>
       <keyBindingA>LeftControl</keyBindingA>
       <keyBindingB>RightControl</keyBindingB>
-    </value>
-  </li>
-  <li>
-    <key>TG_SlaveMenu</key>
-    <value>
-      <keyBindingA>LeftControl</keyBindingA>
-      <keyBindingB>S</keyBindingB>
     </value>
   </li>
   <li>
@@ -530,6 +516,20 @@
     <value>
       <keyBindingA>None</keyBindingA>
       <keyBindingB>None</keyBindingB>
+    </value>
+  </li>
+  <li>
+    <key>MainTab_kNumbersOverviewTab</key>
+    <value>
+      <keyBindingA>None</keyBindingA>
+      <keyBindingB>None</keyBindingB>
+    </value>
+  </li>
+  <li>
+    <key>TG_SlaveMenu</key>
+    <value>
+      <keyBindingA>LeftControl</keyBindingA>
+      <keyBindingB>S</keyBindingB>
     </value>
   </li>
   <li>

@@ -1,10 +1,10 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <PrefsData>
-  <volumeMaster>0.6867322</volumeMaster>
-  <volumeGame>0.6253071</volumeGame>
-  <volumeMusic>0.4778869</volumeMusic>
-  <volumeAmbient>0.1769041</volumeAmbient>
-  <volumeUI>0.5638821</volumeUI>
+  <volumeMaster>0.8280098</volumeMaster>
+  <volumeGame>0.4901719</volumeGame>
+  <volumeMusic>0.502457</volumeMusic>
+  <volumeAmbient>0.3980344</volumeAmbient>
+  <volumeUI>0.6130221</volumeUI>
   <screenWidth>1920</screenWidth>
   <screenHeight>1080</screenHeight>
   <windowPositionX>-2147483648</windowPositionX>
@@ -74,21 +74,12 @@
     <li>Actions\Spawn thing...\CocoonMegascarab</li>
     <li>Actions\Spawn thing...\CocoonMegaspider</li>
     <li>Actions\Spawn thing...\CocoonSpelopede</li>
-    <li>Actions\Spawn thing...\VWE_CombatHandgun</li>
-    <li>Actions\Spawn thing...\VWE_Gun_BattleRifle</li>
-    <li>Actions\Spawn thing...\VWE_Gun_Carbine</li>
-    <li>Actions\Spawn thing...\VWE_Gun_HandCannon</li>
-    <li>Actions\Spawn thing...\VWE_Gun_HMG</li>
-    <li>Actions\Spawn thing...\VWE_Gun_LeverActionRifle</li>
-    <li>Actions\Spawn thing...\VWE_Gun_LightSMG</li>
-    <li>Actions\Spawn thing...\VWE_Gun_MarksmanRifle</li>
-    <li>Actions\Spawn thing...\VWE_Gun_SemiAutomaticRifle</li>
-    <li>Actions\Spawn thing...\VWE_Gun_ServiceRifle</li>
-    <li>Actions\Spawn thing...\VWE_Gun_SMG</li>
-    <li>Actions\Spawn thing...\VWE_SawedOffShotgun</li>
     <li>Actions\T: Set Stuff...</li>
     <li>Actions\T: Set Quality...\Excellent</li>
     <li>Actions\T: Set Quality...\Legendary</li>
+    <li>Actions\BaseGen...\ancientCryptosleepCasket</li>
+    <li>Actions\Refog Map</li>
+    <li>Actions\Spawn Pawn...</li>
   </debugActionPalette>
   <devPalettePosition>
     <x>0</x>
