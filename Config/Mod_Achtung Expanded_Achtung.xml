@@ -1,10 +1,10 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <SettingsBlock>
 	<ModSettings Class="AchtungMod.AchtungSettings">
-		<positioningEnabled>False</positioningEnabled>
+		<positioningEnabled>True</positioningEnabled>
 		<rescueEnabled>True</rescueEnabled>
 		<achtungKey>Ctrl</achtungKey>
-		<forceCommandMenuMode>PressForPosition</forceCommandMenuMode>
+		<forceCommandMenuMode>PressForMenu</forceCommandMenuMode>
 		<forceCommandMenuKey>Alt</forceCommandMenuKey>
 		<draftedColonistDraggingMode>Always</draftedColonistDraggingMode>
 		<BreakLevel>AlmostExtreme</BreakLevel>
