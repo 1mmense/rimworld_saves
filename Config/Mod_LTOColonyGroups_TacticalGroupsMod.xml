@@ -1,18 +1,21 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <SettingsBlock>
 	<ModSettings Class="TacticalGroups.TacticalGroupsSettings">
+		<DisplayFood>True</DisplayFood>
+		<DisplayRest>True</DisplayRest>
 		<DisplayWeapons>True</DisplayWeapons>
 		<DisplayColorBars>True</DisplayColorBars>
 		<DisplayBreakRiskOverlay>True</DisplayBreakRiskOverlay>
 		<WeaponPlacementOffset>-4</WeaponPlacementOffset>
 		<MarginTop>8.42696571</MarginTop>
 		<ColonistBarPositionX>-188.764053</ColonistBarPositionX>
-		<ColonistBarSpacingX>1</ColonistBarSpacingX>
+		<ColonistBarSpacingX>17.8202248</ColonistBarSpacingX>
 		<ColonistBarSpacingY>43.0505638</ColonistBarSpacingY>
 		<ColonyGroupScale>0.5</ColonyGroupScale>
 		<GroupScale>0.516853929</GroupScale>
 		<GroupRowCount>2</GroupRowCount>
-		<HealthBarWidth>5</HealthBarWidth>
+		<PawnNeedsWidth>8</PawnNeedsWidth>
+		<HealthBarWidth>8</HealthBarWidth>
 		<PawnBoxHeight>69.8707886</PawnBoxHeight>
 		<PawnBoxWidth>46.4325829</PawnBoxWidth>
 		<PawnCameraOffsetX>0.0112359524</PawnCameraOffsetX>
