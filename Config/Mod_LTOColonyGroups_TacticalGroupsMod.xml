@@ -6,11 +6,11 @@
 		<DisplayWeapons>True</DisplayWeapons>
 		<DisplayColorBars>True</DisplayColorBars>
 		<DisplayBreakRiskOverlay>True</DisplayBreakRiskOverlay>
-		<WeaponPlacementOffset>-4</WeaponPlacementOffset>
-		<MarginTop>8.42696571</MarginTop>
+		<WeaponPlacementOffset>-6</WeaponPlacementOffset>
+		<MarginTop>2.80898881</MarginTop>
 		<ColonistBarPositionX>-188.764053</ColonistBarPositionX>
 		<ColonistBarSpacingX>17.8202248</ColonistBarSpacingX>
-		<ColonistBarSpacingY>43.0505638</ColonistBarSpacingY>
+		<ColonistBarSpacingY>31.8370781</ColonistBarSpacingY>
 		<ColonyGroupScale>0.5</ColonyGroupScale>
 		<GroupScale>0.516853929</GroupScale>
 		<GroupRowCount>2</GroupRowCount>
@@ -23,8 +23,9 @@
 		<PawnScale>1.03595507</PawnScale>
 		<ColorBarMode>Extended</ColorBarMode>
 		<WeaponShowMode>Always</WeaponShowMode>
+		<WeaponShowScale>0.815730333</WeaponShowScale>
 		<OverridePawnRowCount>True</OverridePawnRowCount>
-		<ColonistBarWidthOffset>-26.9663086</ColonistBarWidthOffset>
+		<ColonistBarWidthOffset>-498.876404</ColonistBarWidthOffset>
 		<AllGroupPresetsSaveable IsNull="True" />
 	</ModSettings>
 </SettingsBlock>

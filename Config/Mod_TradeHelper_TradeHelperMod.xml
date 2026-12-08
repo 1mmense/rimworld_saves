@@ -1,6 +1,6 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <SettingsBlock>
 	<ModSettings Class="TradeHelper.TradeHelperSettings">
-		<TradeHelperWishList>нейтроамин,архо*,*фольг*,Биони*,*омпонент</TradeHelperWishList>
+		<TradeHelperWishList>нейтроамин,архо*,*фольг*,Биони*,*омпонент,*обсид*</TradeHelperWishList>
 	</ModSettings>
 </SettingsBlock>

@@ -2,7 +2,7 @@
 <PrefsData>
   <volumeMaster>0.6007371</volumeMaster>
   <volumeGame>0.4901719</volumeGame>
-  <volumeMusic>0.5454545</volumeMusic>
+  <volumeMusic>0</volumeMusic>
   <volumeAmbient>0.3980344</volumeAmbient>
   <volumeUI>0.6130221</volumeUI>
   <screenWidth>1920</screenWidth>
