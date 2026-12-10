@@ -9,12 +9,12 @@
 		<WeaponPlacementOffset>-6</WeaponPlacementOffset>
 		<MarginTop>2.80898881</MarginTop>
 		<ColonistBarPositionX>-188.764053</ColonistBarPositionX>
-		<ColonistBarSpacingX>17.8202248</ColonistBarSpacingX>
+		<ColonistBarSpacingX>20.6235962</ColonistBarSpacingX>
 		<ColonistBarSpacingY>31.8370781</ColonistBarSpacingY>
 		<ColonyGroupScale>0.5</ColonyGroupScale>
 		<GroupScale>0.516853929</GroupScale>
 		<GroupRowCount>2</GroupRowCount>
-		<PawnNeedsWidth>8</PawnNeedsWidth>
+		<PawnNeedsWidth>7</PawnNeedsWidth>
 		<HealthBarWidth>8</HealthBarWidth>
 		<PawnBoxHeight>69.8707886</PawnBoxHeight>
 		<PawnBoxWidth>46.4325829</PawnBoxWidth>

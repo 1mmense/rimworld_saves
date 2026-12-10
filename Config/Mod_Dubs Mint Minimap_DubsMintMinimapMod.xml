@@ -37,6 +37,7 @@
 			<marker>6</marker>
 		</Predators>
 		<StaticRectPos>(1617, 2)</StaticRectPos>
+		<ShowAnimals>True</ShowAnimals>
 		<ShowCorpses>True</ShowCorpses>
 		<multi21>200</multi21>
 	</ModSettings>

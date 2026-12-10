@@ -519,6 +519,13 @@
     </value>
   </li>
   <li>
+    <key>Dev_QuickGoToConfigPawnPage</key>
+    <value>
+      <keyBindingA>None</keyBindingA>
+      <keyBindingB>None</keyBindingB>
+    </value>
+  </li>
+  <li>
     <key>MainTab_kNumbersOverviewTab</key>
     <value>
       <keyBindingA>None</keyBindingA>
@@ -597,13 +604,6 @@
   </li>
   <li>
     <key>VFE_Dev_Restart</key>
-    <value>
-      <keyBindingA>None</keyBindingA>
-      <keyBindingB>None</keyBindingB>
-    </value>
-  </li>
-  <li>
-    <key>Dev_QuickGoToConfigPawnPage</key>
     <value>
       <keyBindingA>None</keyBindingA>
       <keyBindingB>None</keyBindingB>

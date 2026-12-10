@@ -31,8 +31,8 @@
   <adaptiveTrainingEnabled>False</adaptiveTrainingEnabled>
   <steamDeckKeyboardMode>False</steamDeckKeyboardMode>
   <preferredNames />
-  <resourceReadoutCategorized>True</resourceReadoutCategorized>
-  <runInBackground>True</runInBackground>
+  <resourceReadoutCategorized>False</resourceReadoutCategorized>
+  <runInBackground>False</runInBackground>
   <edgeScreenScroll>False</edgeScreenScroll>
   <rememberDrawStyles>True</rememberDrawStyles>
   <zoomSwitchWorldLayer>False</zoomSwitchWorldLayer>
@@ -82,8 +82,8 @@
     <li>Actions\Spawn Pawn...</li>
   </debugActionPalette>
   <devPalettePosition>
-    <x>0</x>
-    <y>0</y>
+    <x>1475</x>
+    <y>256</y>
   </devPalettePosition>
   <langFolderName>Russian (Русский)</langFolderName>
   <logVerbose>False</logVerbose>

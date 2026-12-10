@@ -11,6 +11,8 @@
 		</ShapeShortcuts>
 		<AdditionalFloodFillBarrierDefs />
 		<DrawBackground>True</DrawBackground>
+		<WindowX>1555</WindowX>
+		<WindowY>607</WindowY>
 		<Keys>
 			<li>Q</li>
 			<li>E</li>
