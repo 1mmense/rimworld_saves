@@ -31,8 +31,8 @@
   <adaptiveTrainingEnabled>False</adaptiveTrainingEnabled>
   <steamDeckKeyboardMode>False</steamDeckKeyboardMode>
   <preferredNames />
-  <resourceReadoutCategorized>False</resourceReadoutCategorized>
-  <runInBackground>False</runInBackground>
+  <resourceReadoutCategorized>True</resourceReadoutCategorized>
+  <runInBackground>True</runInBackground>
   <edgeScreenScroll>False</edgeScreenScroll>
   <rememberDrawStyles>True</rememberDrawStyles>
   <zoomSwitchWorldLayer>False</zoomSwitchWorldLayer>

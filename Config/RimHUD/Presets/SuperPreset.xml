@@ -1,6 +1,6 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <Preset Version="1.17.5" TextSizes="12|100|7|100|-2|100">
-  <Docked Width="83" Height="292" Tabs="7">
+  <Docked Width="88" Height="292">
     <HStack>
       <Panel>
         <Row>
@@ -72,6 +72,9 @@
         </Row>
         <Row>
           <Stat DefName="ToxicEnvironmentResistance" />
+        </Row>
+        <Row>
+          <Stat DefName="PainShockThreshold" />
         </Row>
       </Panel>
       <Panel>

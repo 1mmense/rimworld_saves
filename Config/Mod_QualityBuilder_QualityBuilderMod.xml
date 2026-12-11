@@ -2,8 +2,9 @@
 <SettingsBlock>
 	<ModSettings Class="QualityBuilder.QualityBuilderGlobalModSettings">
 		<defaultUseQBuilder>False</defaultUseQBuilder>
+		<qBuilderSkillDiff>1</qBuilderSkillDiff>
+		<desiredMinQuality>Good</desiredMinQuality>
 		<bestConstructorOverride>null</bestConstructorOverride>
 		<qBuilderMaxRebuildAttempts>2147483647</qBuilderMaxRebuildAttempts>
-		<gizmoOnBlueprintsOnly>True</gizmoOnBlueprintsOnly>
 	</ModSettings>
 </SettingsBlock>
