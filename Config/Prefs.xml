@@ -32,7 +32,7 @@
   <steamDeckKeyboardMode>False</steamDeckKeyboardMode>
   <preferredNames />
   <resourceReadoutCategorized>True</resourceReadoutCategorized>
-  <runInBackground>True</runInBackground>
+  <runInBackground>False</runInBackground>
   <edgeScreenScroll>False</edgeScreenScroll>
   <rememberDrawStyles>True</rememberDrawStyles>
   <zoomSwitchWorldLayer>False</zoomSwitchWorldLayer>
@@ -65,25 +65,19 @@
     <li>Actions\T: Teleport</li>
     <li>Actions\Do incident\CreepJoinerJoin</li>
     <li>Actions\Set Ideo</li>
-    <li>Actions\Do incident\TraderCaravanArrival</li>
-    <li>Actions\Generate quest...\Intro_Deserter\100 points</li>
-    <li>Actions\Spawn thing...\Hive</li>
-    <li>Actions\Spawn Pawn...\Megascarab</li>
-    <li>Actions\Spawn Pawn...\Megaspider</li>
-    <li>Actions\Spawn Pawn...\Spelopede</li>
-    <li>Actions\Spawn thing...\CocoonMegascarab</li>
-    <li>Actions\Spawn thing...\CocoonMegaspider</li>
-    <li>Actions\Spawn thing...\CocoonSpelopede</li>
     <li>Actions\T: Set Stuff...</li>
     <li>Actions\T: Set Quality...\Excellent</li>
     <li>Actions\T: Set Quality...\Legendary</li>
     <li>Actions\BaseGen...\ancientCryptosleepCasket</li>
     <li>Actions\Refog Map</li>
     <li>Actions\Spawn Pawn...</li>
+    <li>Actions\Execute raid with faction...</li>
+    <li>Actions\Execute raid with specifics...</li>
+    <li>Actions\Spawn thing...\Gun_ChainShotgun</li>
   </debugActionPalette>
   <devPalettePosition>
-    <x>1475</x>
-    <y>256</y>
+    <x>111</x>
+    <y>6</y>
   </devPalettePosition>
   <langFolderName>Russian (Русский)</langFolderName>
   <logVerbose>False</logVerbose>

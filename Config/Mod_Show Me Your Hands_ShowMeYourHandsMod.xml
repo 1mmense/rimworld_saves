@@ -1,17 +1,108 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <SettingsBlock>
 	<ModSettings Class="ShowMeYourHands.ShowMeYourHandsModSettings">
+		<MatchArtificialLimbColor>True</MatchArtificialLimbColor>
 		<ManualMainHandPositions>
-			<keys />
-			<values />
+			<keys>
+				<li>VWE_Gun_LightSMG_Unique</li>
+				<li>VWE_Gun_CombatHandgun_Unique</li>
+				<li>VWE_Gun_HandCannon_Unique</li>
+				<li>VWE_Gun_SawedOffShotgun_Unique</li>
+				<li>VWE_Gun_SemiAutomaticRifle_Unique</li>
+				<li>VWE_Gun_ServiceRifle_Unique</li>
+				<li>VWE_Gun_SMG_Unique</li>
+				<li>VWE_Gun_TrenchGun_Unique</li>
+				<li>VWE_Gun_ChargePistol_Unique</li>
+				<li>VWE_Gun_ChargeSMG_Unique</li>
+				<li>VWE_Gun_ChargeSniperRifle_Unique</li>
+				<li>VWE_Bow_Crossbow_Unique</li>
+				<li>VWE_Gun_ChargeMinigun_Unique</li>
+				<li>VWE_Gun_ChargeShotgun</li>
+			</keys>
+			<values>
+				<li>(-0.070, 0.100, -0.075)</li>
+				<li>(-0.120, 0.100, -0.080)</li>
+				<li>(-0.170, 0.100, -0.055)</li>
+				<li>(-0.220, 0.100, -0.045)</li>
+				<li>(-0.285, 0.100, -0.030)</li>
+				<li>(-0.245, 0.100, -0.050)</li>
+				<li>(-0.175, 0.100, -0.135)</li>
+				<li>(-0.195, 0.100, -0.090)</li>
+				<li>(-0.150, 0.100, -0.115)</li>
+				<li>(-0.135, 0.100, -0.070)</li>
+				<li>(-0.315, 0.100, -0.075)</li>
+				<li>(-0.130, 0.100, -0.070)</li>
+				<li>(-0.325, 0.100, 0.205)</li>
+				<li>(-0.180, 0.100, -0.095)</li>
+			</values>
 		</ManualMainHandPositions>
 		<ManualOffHandPositions>
-			<keys />
-			<values />
+			<keys>
+				<li>VWE_Gun_LightSMG_Unique</li>
+				<li>VWE_Gun_CombatHandgun_Unique</li>
+				<li>VWE_Gun_HandCannon_Unique</li>
+				<li>VWE_Gun_SawedOffShotgun_Unique</li>
+				<li>VWE_Gun_SemiAutomaticRifle_Unique</li>
+				<li>VWE_Gun_ServiceRifle_Unique</li>
+				<li>VWE_Gun_SMG_Unique</li>
+				<li>VWE_Gun_TrenchGun_Unique</li>
+				<li>VWE_Gun_ChargePistol_Unique</li>
+				<li>VWE_Gun_ChargeSMG_Unique</li>
+				<li>VWE_Gun_ChargeSniperRifle_Unique</li>
+				<li>VWE_Bow_Crossbow_Unique</li>
+				<li>VWE_Gun_ChargeMinigun_Unique</li>
+				<li>VWE_Gun_ChargeShotgun</li>
+			</keys>
+			<values>
+				<li>(0.000, 0.000, 0.000)</li>
+				<li>(0.000, 0.000, 0.000)</li>
+				<li>(0.000, 0.000, 0.000)</li>
+				<li>(0.000, 0.000, 0.000)</li>
+				<li>(0.200, -0.100, -0.025)</li>
+				<li>(0.155, -0.100, 0.010)</li>
+				<li>(0.220, -0.100, -0.095)</li>
+				<li>(0.210, -0.100, -0.100)</li>
+				<li>(0.000, 0.000, 0.000)</li>
+				<li>(0.100, -0.100, -0.150)</li>
+				<li>(0.090, -0.100, -0.055)</li>
+				<li>(0.105, -0.100, -0.105)</li>
+				<li>(0.005, -0.100, -0.150)</li>
+				<li>(0.255, -0.100, -0.110)</li>
+			</values>
 		</ManualOffHandPositions>
 		<ManualMainHandRotations>
-			<keys />
-			<values />
+			<keys>
+				<li>VWE_Gun_LightSMG_Unique</li>
+				<li>VWE_Gun_CombatHandgun_Unique</li>
+				<li>VWE_Gun_HandCannon_Unique</li>
+				<li>VWE_Gun_SawedOffShotgun_Unique</li>
+				<li>VWE_Gun_SemiAutomaticRifle_Unique</li>
+				<li>VWE_Gun_ServiceRifle_Unique</li>
+				<li>VWE_Gun_SMG_Unique</li>
+				<li>VWE_Gun_TrenchGun_Unique</li>
+				<li>VWE_Gun_ChargePistol_Unique</li>
+				<li>VWE_Gun_ChargeSMG_Unique</li>
+				<li>VWE_Gun_ChargeSniperRifle_Unique</li>
+				<li>VWE_Bow_Crossbow_Unique</li>
+				<li>VWE_Gun_ChargeMinigun_Unique</li>
+				<li>VWE_Gun_ChargeShotgun</li>
+			</keys>
+			<values>
+				<li>-59</li>
+				<li>-54</li>
+				<li>-33</li>
+				<li>0</li>
+				<li>0</li>
+				<li>-51</li>
+				<li>-49</li>
+				<li>-11</li>
+				<li>-48</li>
+				<li>-39</li>
+				<li>-13</li>
+				<li>-10</li>
+				<li>10</li>
+				<li>-33</li>
+			</values>
 		</ManualMainHandRotations>
 		<GeneratedHandPositions>
 			<keys>
@@ -236,8 +327,38 @@
 			</values>
 		</GeneratedHandPositions>
 		<ManualOffHandRotations>
-			<keys />
-			<values />
+			<keys>
+				<li>VWE_Gun_LightSMG_Unique</li>
+				<li>VWE_Gun_CombatHandgun_Unique</li>
+				<li>VWE_Gun_HandCannon_Unique</li>
+				<li>VWE_Gun_SawedOffShotgun_Unique</li>
+				<li>VWE_Gun_SemiAutomaticRifle_Unique</li>
+				<li>VWE_Gun_ServiceRifle_Unique</li>
+				<li>VWE_Gun_SMG_Unique</li>
+				<li>VWE_Gun_TrenchGun_Unique</li>
+				<li>VWE_Gun_ChargePistol_Unique</li>
+				<li>VWE_Gun_ChargeSMG_Unique</li>
+				<li>VWE_Gun_ChargeSniperRifle_Unique</li>
+				<li>VWE_Bow_Crossbow_Unique</li>
+				<li>VWE_Gun_ChargeMinigun_Unique</li>
+				<li>VWE_Gun_ChargeShotgun</li>
+			</keys>
+			<values>
+				<li>0</li>
+				<li>0</li>
+				<li>0</li>
+				<li>0</li>
+				<li>0</li>
+				<li>0</li>
+				<li>-89</li>
+				<li>0</li>
+				<li>0</li>
+				<li>-51</li>
+				<li>0</li>
+				<li>11</li>
+				<li>-23</li>
+				<li>7</li>
+			</values>
 		</ManualOffHandRotations>
 		<ShowOnRace>
 			<keys>
