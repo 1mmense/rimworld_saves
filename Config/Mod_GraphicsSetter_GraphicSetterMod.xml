@@ -1,6 +1,12 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <SettingsBlock>
 	<ModSettings Class="GraphicSetter.GraphicSetterModSettings">
-		<settings />
+		<settings>
+			<overrideFilterMode>True</overrideFilterMode>
+			<textureFilterMode>2</textureFilterMode>
+			<overrideAnisotropicLevel>True</overrideAnisotropicLevel>
+			<anisotropicLevel>8</anisotropicLevel>
+			<overrideMipMapBias>True</overrideMipMapBias>
+		</settings>
 	</ModSettings>
 </SettingsBlock>
